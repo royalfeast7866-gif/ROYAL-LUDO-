@@ -1,0 +1,6 @@
+{
+  "name": "Royal Ludo",
+  "description": "Classic 15x15 tabletop Ludo board game with smart AI opponents, pass-and-play multiplayer, tactile dice, and step-by-step hopping animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
